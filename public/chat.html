@@ -1,0 +1,106 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yaploop — Private Chat</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <main class="chat-layout">
+
+        <aside class="chat-sidebar">
+
+            <h1>yaploop</h1>
+            <p class="tagline">Less scrolling. More yapping.</p>
+
+            <div class="user-profile">
+                <span class="status-dot"></span>
+                <span id="currentUsername">Loading...</span>
+            </div>
+
+            <!-- Find Friends -->
+            <h3>FIND FRIENDS</h3>
+
+            <form id="searchForm">
+                <input
+                    type="text"
+                    id="searchUsername"
+                    placeholder="Enter username..."
+                    minlength="3"
+                    maxlength="20"
+                    autocomplete="off"
+                    required
+                >
+                <button type="submit">Search</button>
+            </form>
+
+            <div id="searchResult"></div>
+
+            <!-- Friend Requests -->
+            <h3>FRIEND REQUESTS</h3>
+
+            <ul id="incomingRequests">
+                <li>No new requests.</li>
+            </ul>
+
+            <!-- My Friends -->
+            <h3>MY FRIENDS</h3>
+
+            <ul id="friendsList" class="online-user-list">
+                <li>No friends yet. Find someone! →</li>
+            </ul>
+
+            <!-- Temporary compatibility with existing chat.js -->
+            <ul id="onlineUsers" hidden></ul>
+
+            <button id="logoutButton" class="join-button">
+                Leave Chat
+            </button>
+
+        </aside>
+
+        <!-- Chat Area -->
+        <section class="chat-main">
+
+            <div id="emptyChat" class="chat-welcome">
+                <h2>Welcome to Yaploop 🔁</h2>
+                <p>Add your friends and start private conversations!</p>
+            </div>
+
+            <div id="conversation" class="conversation" hidden>
+
+                <header class="conversation-header">
+                    <div>
+                        <h2 id="chatUsername">Username</h2>
+                        <p>Private conversation</p>
+                    </div>
+                </header>
+
+                <div id="messages" class="messages"></div>
+
+                <form id="messageForm" class="message-form">
+                    <input
+                        type="text"
+                        id="messageInput"
+                        placeholder="Type your message..."
+                        maxlength="2000"
+                        autocomplete="off"
+                        required
+                    >
+                    <button type="submit">Send</button>
+                </form>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="js/chat.js"></script>
+
+</body>
+</html>

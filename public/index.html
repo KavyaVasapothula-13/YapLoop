@@ -1,0 +1,89 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yaploop - Start Chatting</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <nav class="navbar">
+            <div class="logo">
+                <span class="logo-icon">Y</span>
+                <span>yaploop</span>
+            </div>
+            <div class="nav-status">
+                <span class="status-dot"></span>
+                Chat freely
+            </div>
+        </nav>
+
+        <main class="welcome-section">
+
+            <div class="welcome-text">
+                <div class="tagline">YOUR SPACE TO CONNECT</div>
+
+                <h1>
+                    Less scrolling.<br>
+                    <span>More yapping.</span>
+                </h1>
+
+                <p>
+                    Meet people, start conversations,
+                    and let the yapping begin.
+                </p>
+            </div>
+
+            <div class="join-card">
+
+                <div class="card-icon">💬</div>
+
+                <h2>Join the conversation</h2>
+
+                <p>Choose a unique username to get started.</p>
+
+                <form id="joinForm">
+
+                    <label for="username">Your username</label>
+
+                    <input
+                        type="text"
+                        id="username"
+                        placeholder="e.g. xyz123"
+                        minlength="3"
+                        maxlength="20"
+                        autocomplete="off"
+                        required
+                    >
+
+                    <button type="submit" id="joinButton">
+                        Start Chatting
+                        <span>→</span>
+                    </button>
+
+                    <p id="errorMessage" class="error-message"></p>
+
+                </form>
+
+                <div class="card-footer">
+                    No accounts. No passwords. Just conversations.
+                </div>
+
+            </div>
+
+        </main>
+
+        <footer>
+            © 2026 Yaploop. Made for conversations.
+        </footer>
+
+    </div>
+
+    <script src="js/join.js"></script>
+
+</body>
+</html>
